@@ -2,7 +2,7 @@
 
 Drafts for directory listings and community posts. Every fact here is checked against the
 app (`web/src/game.js`, `web/public/index.html`, `/about`) as of 2026-11-26. Nothing below
-has been posted yet; each post needs the owner's approval of the exact text first.
+has been posted to a community yet; directory submissions are listed under "Submission status".
 
 Wording rule (from the TikTok removal): say "play chips" / "no real money"; avoid
 "bet real money", "casino", "gambling app", "win cash".
@@ -36,6 +36,20 @@ no account. Bets, the pot and payouts update on every phone at once.
 - Free, no ads, play chips only (no real money)
 
 It does not deal cards, decide who wins, or split side pots automatically.
+
+## Submission status
+
+Submitted from the owner's logged-in Chrome on 2026-12-02 with the text below.
+
+| Directory | Status |
+| --- | --- |
+| AlternativeTo | Submitted as **EasyPoker Chips** (the `easypoker` slug belongs to the unrelated easy.poker app): alternativeto.net/software/easypoker-chips/. Free review queue, which can take a long time; the $25/$35 paid review was declined. Alternatives linked: EasyPoker (easy.poker), HG Poker: Home Game Tracker, Felt: Poker Director. |
+| StartupBuffer | Submitted for review (category Gaming), contact hello@easypoker.cc, which receives the private edit link. The $149 promotion offer was declined. |
+| Startup Fame | Entry saved in the dashboard (startupfa.me/dashboard/easypoker) but **not listed**: the free tier lists it only once a Startup Fame badge is on the easypoker.cc homepage. Paid tiers: $19 or $149 a month. |
+| BetaList | Not submitted: a Cloudflare human check blocks the submit page. |
+| SaaSHub | Not submitted: the site asks for the human to submit. |
+| PitchWall, PeerPush, TinyLaunch | Not tried: in an earlier run the Chrome extension was blocked on all three. |
+| MCP registries (MCP Registry, Glama, mcp.so, awesome-remote-mcp-servers) | Not applicable: EasyPoker has no MCP server. |
 
 ## AlternativeTo
 
